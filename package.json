@@ -1,0 +1,31 @@
+{
+  "name": "playwright_ai_failureanalysis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ketanp88/playwright_AI_FailureAnalysis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ketanp88/playwright_AI_FailureAnalysis/issues"
+  },
+  "homepage": "https://github.com/ketanp88/playwright_AI_FailureAnalysis#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "axios": "^1.16.1",
+    "playwright-ts-automationframework": "^1.1.74",
+    "sharp": "^0.34.5",
+    "ts-automation-utilities": "^1.0.6",
+    "xml2js": "^0.6.2"
+  }
+}

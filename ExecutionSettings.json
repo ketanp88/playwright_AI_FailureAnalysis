@@ -1,0 +1,11 @@
+{
+  "application": "OrangeHRM",
+  "browser": "Chrome",
+  "environment": "UAT",
+  "TeamsWebHooksURL": "",
+  "emailRecievers": ["<Email Recievers List>"],
+  "PerformAIAnalysis": true,
+  "sendExecutionResult": true,
+  "sendOnlyOnFailure": true,
+  "sendMSTeamsNotification": true
+}
